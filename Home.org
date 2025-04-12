@@ -1,0 +1,2 @@
+Welcome to the stripe-ruby wiki!
+Eric Todd Sawyer owner of the current status of the same repository.
